@@ -1,0 +1,158 @@
+Inheritance :
+
+package present;
+
+    class Employers{
+
+	String name;
+	int id;
+	
+	void work() {
+		System.out.println("Working");
+	}
+	
+
+}
+
+
+public class Employee extends Employers{
+	void salary() {
+		System.out.println("Salarying");
+	}
+	
+
+	public static void main(String[] args) {
+		
+		String employeename;
+		int employeeid;
+		
+		
+		Employee employee=new Employee ();
+		employee.work();
+		employee.name=" Maadhu";
+		employee.id= DC00361;
+		System.out.println("Name:"+employee.name);
+		System.out.println("ID:"+employee.id);
+   }
+
+}
+------------- X ------------
+
+   method overriding
+
+
+package present;
+class Courseclass{
+	void play() {
+		System.out.println("parent playing method");
+		
+	}
+}
+
+public class Overriding extends Courseclass {
+
+	@Override
+	void play() {
+		System.out.println("child playing method");
+		
+	}
+	public static void main(String[] args) {
+		
+		Overriding m= new Overriding();
+		m.play();
+		Courseclass c=new Courseclass();
+
+	}
+
+}
+----------- X -----------
+
+
+encapsulation using private field and public methods :
+
+
+package present;
+
+class Courseclass{
+	
+       private String myid="Courseclass";
+	void teach() {
+		System.out.println("courseclass teaching method");
+		
+	}
+	private void subration() {
+		int a=24;
+		int b=12;
+		System.out.println(a-b);
+	}
+	public void getid() {
+		System.out.println(myid);
+	}
+	public void insert() {
+		int a=33;int c=23;
+		int d=a/c;
+		System.out.println("divding:"+d);
+		subration();
+	}
+}
+
+
+public class Overriding extends Courseclass {
+
+	@Override
+	void learn() {
+		System.out.println("child learning method");
+		
+	}
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Overriding m= new Overriding();
+		m.teach();
+		m.getid();
+		m.insert();
+	}
+
+}
+------------- X -------------
+
+
+ multiple OOPS principles like inheritance,overloading,overriding,
+
+
+package present;
+class Vehicles {
+    void speed() {//method
+        System.out.println("Vehicles speed");
+    }
+
+    // Overloading same name, different parameter
+    void sound(String type) {
+        System.out.println("Vehicles makes " + type + "speed ");
+    }
+}
+class  bike extends Vehicles{
+	void sound() {  //overriding
+		System.out.println("lorry riding");
+	}
+}
+
+
+public class Inoverloadoverriding {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Vehicles v =new Vehicles();
+		v.sound();
+		v.speed(" speed ");//overload
+		
+		lorry l=new lorry();
+		b.speed();//override
+		
+		
+
+
+	}
+
+}
+
+------------ X --------------
